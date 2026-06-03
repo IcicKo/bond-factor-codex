@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/fixed-income-dashboard.schema.json",
+  "title": "固定收益区域相对价值 Dashboard 数据结构",
+  "type": "object",
+  "required": [
+    "metadata",
+    "navigation",
+    "headlineMetrics",
+    "macroThesis",
+    "factorBoard",
+    "charts",
+    "sovereignTable",
+    "spreadPercentiles",
+    "regionalValue",
+    "factorSynthesis",
+    "bondMatrix",
+    "finalViews",
+    "risks"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["title", "subtitle", "period", "asOf", "scope", "coreView", "disclaimer"],
+      "properties": {
+        "title": { "type": "string" },
+        "subtitle": { "type": "string" },
+        "period": { "type": "string" },
+        "asOf": { "type": "string" },
+        "institution": { "type": "string" },
+        "scope": { "type": "string" },
+        "coreView": { "type": "string" },
+        "disclaimer": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "navigation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" }
+        }
+      }
+    },
+    "headlineMetrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label", "value", "detail"],
+        "properties": {
+          "label": { "type": "string" },
+          "value": { "type": "string" },
+          "detail": { "type": "string" }
+        }
+      }
+    },
+    "macroThesis": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "factorBoard": {
+      "type": "object",
+      "required": ["summary", "scale", "factors"],
+      "properties": {
+        "summary": {
+          "type": "object",
+          "required": ["score", "label", "message"],
+          "properties": {
+            "score": { "type": "number", "minimum": -2, "maximum": 2 },
+            "label": { "type": "string" },
+            "message": { "type": "string" }
+          }
+        },
+        "scale": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["score", "label"],
+            "properties": {
+              "score": { "type": "number", "minimum": -2, "maximum": 2 },
+              "label": { "type": "string" }
+            }
+          }
+        },
+        "factors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["category", "name", "score", "direction", "interpretation"],
+            "properties": {
+              "category": { "type": "string" },
+              "name": { "type": "string" },
+              "score": { "type": "number", "minimum": -2, "maximum": 2 },
+              "direction": { "type": "string" },
+              "interpretation": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "charts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["title", "labels", "series"],
+        "properties": {
+          "title": { "type": "string" },
+          "subtitle": { "type": "string" },
+          "unit": { "type": "string" },
+          "labels": { "type": "array", "items": { "type": "string" } },
+          "reference": { "type": "number" },
+          "stacked": { "type": "boolean" },
+          "series": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "values"],
+              "properties": {
+                "name": { "type": "string" },
+                "color": { "type": "string" },
+                "values": { "type": "array", "items": { "type": "number" } }
+              }
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "sovereignTable": { "type": "array", "items": { "type": "object" } },
+    "spreadPercentiles": { "type": "array", "items": { "type": "object" } },
+    "regionalValue": { "type": "array", "items": { "type": "object" } },
+    "factorSynthesis": { "type": "array", "items": { "type": "object" } },
+    "bondMatrix": { "type": "array", "items": { "type": "object" } },
+    "finalViews": {
+      "type": "object",
+      "required": ["overweight", "neutral", "underweight"],
+      "properties": {
+        "overweight": { "type": "array", "items": { "type": "string" } },
+        "neutral": { "type": "array", "items": { "type": "string" } },
+        "underweight": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "risks": { "type": "array", "items": { "type": "object" } }
+  },
+  "additionalProperties": true
+}

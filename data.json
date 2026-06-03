@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "title": "固定收益区域相对价值 Dashboard",
+    "subtitle": "从宏观、利率、曲线、通胀、信用利差到债券赛道观点",
+    "period": "2026 年 6 月框架版",
+    "asOf": "2026-06-03",
+    "institution": "财富管理投研团队",
+    "scope": "美国、德国、英国、香港、日本、澳大利亚",
+    "coreView": "久期选择性偏多 · 信用利差估值偏贵 · 区域上德国/澳洲优于高 beta 美国信用",
+    "disclaimer": "框架数据为示例口径，用于展示分析结构，不构成投资建议。正式发布前请替换为投研确认数据并经合规审核。"
+  },
+  "navigation": [
+    { "id": "scoreboard", "label": "主图因子" },
+    { "id": "macro", "label": "宏观" },
+    { "id": "rates", "label": "利率与曲线" },
+    { "id": "inflation", "label": "通胀与实际利率" },
+    { "id": "credit", "label": "信用利差" },
+    { "id": "regional", "label": "地区比较" },
+    { "id": "factors", "label": "因子归纳" },
+    { "id": "matrix", "label": "债券观点" },
+    { "id": "risks", "label": "风险" }
+  ],
+  "headlineMetrics": [
+    { "label": "覆盖市场", "value": "6", "detail": "US · DE · UK · HK · JP · AU" },
+    { "label": "核心矛盾", "value": "利率高 / 利差紧", "detail": "收益率吸引力更多来自基础利率" },
+    { "label": "政策环境", "value": "分化", "detail": "Fed/BoE 待确认，ECB/RBA 更清晰，BoJ 正常化" },
+    { "label": "组合含义", "value": "先利率后信用", "detail": "信用以高质量、短久期、地区选择为主" }
+  ],
+  "macroThesis": [
+    "增长没有全面衰退，但美国与英国动能放缓，欧洲低位修复，日本与澳洲受政策正常化影响更大。",
+    "通胀主线回落，但服务通胀、工资与能源扰动让央行难以快速大幅宽松。",
+    "债券机会首先来自高名义收益率与实际利率，其次才是信用利差；利差偏紧意味着高 beta 信用需要谨慎。"
+  ],
+  "factorBoard": {
+    "summary": {
+      "score": 1,
+      "label": "选择性偏多",
+      "message": "当前固定收益机会主要来自高利率和地区分化，而不是信用利差大幅便宜。组合应偏久期、重质量、少追高 beta 信用。"
+    },
+    "scale": [
+      { "score": -2, "label": "强回避" },
+      { "score": -1, "label": "谨慎" },
+      { "score": 0, "label": "中性" },
+      { "score": 1, "label": "看好" },
+      { "score": 2, "label": "强看好" }
+    ],
+    "factors": [
+      { "category": "宏观", "name": "增长", "score": -1, "direction": "放缓但非衰退", "interpretation": "增长降温支持债券，但不足以全面转向衰退交易。" },
+      { "category": "宏观", "name": "通胀", "score": 0, "direction": "回落但粘性仍在", "interpretation": "通胀约束仓位，英国和澳洲尤其需要保守处理。" },
+      { "category": "宏观", "name": "政策", "score": 1, "direction": "宽松分化", "interpretation": "ECB/RBA 路径更清晰，BoJ 正常化带来反向风险。" },
+      { "category": "利率", "name": "久期", "score": 1, "direction": "选择性偏多", "interpretation": "美国、英国、澳洲收益率高，但日本长端需谨慎。" },
+      { "category": "利率", "name": "收益率曲线", "score": 1, "direction": "曲线修复", "interpretation": "倒挂修复和期限溢价回归支持曲线策略。" },
+      { "category": "利率", "name": "实际利率", "score": 1, "direction": "估值缓冲", "interpretation": "多数市场实际利率提供一定久期保护。" },
+      { "category": "信用", "name": "利差估值", "score": -1, "direction": "偏贵", "interpretation": "IG/HY 利差低分位，风险补偿不足。" },
+      { "category": "信用", "name": "信用周期", "score": 0, "direction": "尚未恶化", "interpretation": "违约率不高，但贷款标准、供给和私募信用需跟踪。" },
+      { "category": "信用", "name": "信用质量", "score": 1, "direction": "重质量", "interpretation": "高质量 IG、银行债、短久期信用优于高 beta HY。" },
+      { "category": "区域/执行", "name": "地区相对价值", "score": 2, "direction": "分化显著", "interpretation": "德国与澳洲得分靠前，美国国债可配，香港/日本更依赖选择。" },
+      { "category": "区域/执行", "name": "FX/对冲成本", "score": 0, "direction": "单独核算", "interpretation": "跨地区配置不能只比较名义收益率，需扣除对冲成本。" },
+      { "category": "区域/执行", "name": "流动性", "score": 1, "direction": "优先公开市场", "interpretation": "主权债、核心 IG、银行债流动性优于弱资质信用。" }
+    ]
+  },
+  "charts": {
+    "growth": {
+      "title": "主要地区 GDP 同比增速",
+      "subtitle": "增长仍在，但美国/英国边际降温，欧洲低位企稳",
+      "unit": "%",
+      "labels": ["2023Q1", "2023Q2", "2023Q3", "2023Q4", "2024Q1", "2024Q2", "2024Q3", "2024Q4", "2025Q1", "2025Q2", "2025Q3", "2025Q4", "2026Q1"],
+      "series": [
+        { "name": "美国", "color": "#004B5D", "values": [2.4, 2.8, 3.0, 2.7, 2.5, 2.3, 2.1, 1.9, 1.8, 1.7, 1.6, 1.5, 1.4] },
+        { "name": "德国", "color": "#65B9C6", "values": [-0.1, -0.2, -0.3, -0.1, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9] },
+        { "name": "英国", "color": "#FF5C22", "values": [0.6, 0.4, 0.3, 0.2, 0.5, 0.8, 0.9, 0.8, 0.7, 0.7, 0.8, 0.9, 0.9] },
+        { "name": "香港", "color": "#8D3C8F", "values": [2.6, 2.2, 2.8, 3.1, 2.7, 2.4, 2.2, 2.1, 2.0, 2.0, 2.1, 2.1, 2.2] },
+        { "name": "日本", "color": "#789904", "values": [1.3, 1.1, 0.7, 0.4, 0.5, 0.7, 0.8, 0.9, 0.9, 0.8, 0.8, 0.7, 0.7] },
+        { "name": "澳大利亚", "color": "#B87000", "values": [2.2, 2.0, 1.8, 1.7, 1.6, 1.5, 1.5, 1.6, 1.7, 1.8, 1.9, 1.9, 2.0] }
+      ]
+    },
+    "pmi": {
+      "title": "制造业与服务业景气度",
+      "subtitle": "50 为荣枯线，服务业韧性强于制造业",
+      "labels": ["美国", "德国", "英国", "香港", "日本", "澳大利亚"],
+      "series": [
+        { "name": "制造业 PMI", "color": "#004B5D", "values": [49.2, 47.4, 49.7, 50.5, 49.8, 50.8] },
+        { "name": "服务业 PMI", "color": "#65B9C6", "values": [52.4, 51.0, 51.8, 52.1, 52.6, 51.4] }
+      ],
+      "reference": 50
+    },
+    "inflation": {
+      "title": "核心通胀路径",
+      "subtitle": "通胀回落但尚未回到所有央行可放心区间",
+      "unit": "%",
+      "labels": ["2023Q1", "2023Q2", "2023Q3", "2023Q4", "2024Q1", "2024Q2", "2024Q3", "2024Q4", "2025Q1", "2025Q2", "2025Q3", "2025Q4", "2026Q1"],
+      "series": [
+        { "name": "美国", "color": "#004B5D", "values": [5.6, 5.1, 4.6, 4.0, 3.6, 3.3, 3.1, 3.0, 2.9, 2.8, 2.7, 2.7, 2.6] },
+        { "name": "欧元区", "color": "#65B9C6", "values": [5.4, 5.2, 4.5, 3.8, 3.0, 2.8, 2.6, 2.5, 2.4, 2.3, 2.3, 2.2, 2.2] },
+        { "name": "英国", "color": "#FF5C22", "values": [6.2, 6.8, 6.1, 5.2, 4.3, 3.8, 3.5, 3.4, 3.3, 3.2, 3.1, 3.0, 3.0] },
+        { "name": "日本", "color": "#789904", "values": [2.4, 2.6, 2.8, 2.7, 2.6, 2.5, 2.5, 2.4, 2.4, 2.3, 2.3, 2.2, 2.2] },
+        { "name": "澳大利亚", "color": "#B87000", "values": [6.6, 6.0, 5.4, 4.6, 4.1, 3.8, 3.6, 3.4, 3.3, 3.2, 3.0, 2.9, 2.9] }
+      ],
+      "reference": 2
+    },
+    "policy": {
+      "title": "政策利率路径",
+      "subtitle": "政策方向分化决定地区久期相对价值",
+      "unit": "%",
+      "labels": ["2023", "2024", "2025", "2026E"],
+      "series": [
+        { "name": "Fed", "color": "#004B5D", "values": [5.5, 5.0, 4.25, 3.75] },
+        { "name": "ECB", "color": "#65B9C6", "values": [4.0, 3.75, 2.75, 2.25] },
+        { "name": "BoE", "color": "#FF5C22", "values": [5.25, 5.0, 4.25, 3.75] },
+        { "name": "BoJ", "color": "#789904", "values": [-0.1, 0.1, 0.5, 0.75] },
+        { "name": "RBA", "color": "#B87000", "values": [4.35, 4.35, 3.85, 3.35] }
+      ]
+    },
+    "yieldCurves": {
+      "title": "当前收益率曲线",
+      "subtitle": "曲线形态决定久期和期限结构选择",
+      "unit": "%",
+      "labels": ["2Y", "5Y", "10Y", "30Y"],
+      "series": [
+        { "name": "美国", "color": "#004B5D", "values": [4.10, 3.80, 4.25, 4.55] },
+        { "name": "德国", "color": "#65B9C6", "values": [2.25, 2.35, 2.65, 3.05] },
+        { "name": "英国", "color": "#FF5C22", "values": [4.15, 4.25, 4.65, 5.20] },
+        { "name": "香港", "color": "#8D3C8F", "values": [3.75, 3.65, 3.80, 4.05] },
+        { "name": "日本", "color": "#789904", "values": [0.75, 1.05, 1.55, 2.55] },
+        { "name": "澳大利亚", "color": "#B87000", "values": [3.80, 3.95, 4.25, 4.55] }
+      ]
+    },
+    "creditSpreads": {
+      "title": "主要信用利差走势",
+      "subtitle": "利差处低分位，信用收益率吸引力更多来自基础利率而非风险补偿",
+      "unit": "bp",
+      "labels": ["2021", "2022", "2023", "2024", "2025", "2026"],
+      "series": [
+        { "name": "美国 IG", "color": "#004B5D", "values": [88, 145, 128, 106, 94, 86] },
+        { "name": "美国 HY", "color": "#FF5C22", "values": [310, 520, 430, 370, 335, 310] },
+        { "name": "欧洲 IG", "color": "#65B9C6", "values": [92, 175, 150, 118, 105, 96] },
+        { "name": "欧洲 HY", "color": "#8D3C8F", "values": [340, 610, 505, 425, 380, 350] },
+        { "name": "亚洲美元债", "color": "#789904", "values": [165, 320, 260, 220, 205, 190] },
+        { "name": "澳洲 IG", "color": "#B87000", "values": [78, 138, 120, 102, 92, 84] }
+      ]
+    },
+    "allInYield": {
+      "title": "信用债总收益率拆解",
+      "subtitle": "高收益率 ≠ 高利差补偿，需拆成基础利率 + 信用利差",
+      "labels": ["美国 IG", "美国 HY", "欧洲 IG", "欧洲 HY", "GBP IG", "亚洲美元债", "澳洲 IG"],
+      "series": [
+        { "name": "基础利率", "color": "#65B9C6", "values": [4.25, 4.25, 2.65, 2.65, 4.65, 3.80, 4.25] },
+        { "name": "信用利差", "color": "#FF5C22", "values": [0.86, 3.10, 0.96, 3.50, 1.20, 1.90, 0.84] }
+      ],
+      "stacked": true
+    },
+    "creditCycle": {
+      "title": "信用周期风险指标",
+      "subtitle": "违约率不高，但贷款标准、评级迁移与私募信用值得跟踪",
+      "labels": ["贷款标准收紧", "HY 违约率", "评级下调/上调", "融资成本压力", "私募信用压力", "一级供给"],
+      "series": [
+        { "name": "风险读数", "color": "#004B5D", "values": [62, 38, 54, 58, 66, 60] }
+      ],
+      "reference": 50
+    }
+  },
+  "sovereignTable": [
+    { "region": "美国", "policy": "Fed", "yield2y": 4.10, "yield10y": 4.25, "yield30y": 4.55, "curve2s10s": 15, "real10y": 1.90, "yieldPercentile": 82, "read": "久期有价值，曲线修复空间有限" },
+    { "region": "德国", "policy": "ECB", "yield2y": 2.25, "yield10y": 2.65, "yield30y": 3.05, "curve2s10s": 40, "real10y": 0.70, "yieldPercentile": 72, "read": "政策宽松更清晰，核心欧债防御价值较好" },
+    { "region": "英国", "policy": "BoE", "yield2y": 4.15, "yield10y": 4.65, "yield30y": 5.20, "curve2s10s": 50, "real10y": 1.55, "yieldPercentile": 85, "read": "收益率高但通胀粘性仍限制久期仓位" },
+    { "region": "香港", "policy": "HKMA", "yield2y": 3.75, "yield10y": 3.80, "yield30y": 4.05, "curve2s10s": 5, "real10y": 1.35, "yieldPercentile": 76, "read": "跟随美元利率，信用选择比久期方向更重要" },
+    { "region": "日本", "policy": "BoJ", "yield2y": 0.75, "yield10y": 1.55, "yield30y": 2.55, "curve2s10s": 80, "real10y": -0.40, "yieldPercentile": 91, "read": "收益率处新高，但政策正常化使长久期波动较大" },
+    { "region": "澳大利亚", "policy": "RBA", "yield2y": 3.80, "yield10y": 4.25, "yield30y": 4.55, "curve2s10s": 45, "real10y": 1.15, "yieldPercentile": 80, "read": "收益率高、曲线正常，半政府债和银行债相对均衡" }
+  ],
+  "spreadPercentiles": [
+    { "market": "美国 IG", "current": 86, "percentile": 18, "allInYield": 5.11, "view": "利差偏贵，收益率尚可" },
+    { "market": "美国 HY", "current": 310, "percentile": 16, "allInYield": 7.35, "view": "风险补偿偏薄" },
+    { "market": "欧洲 IG", "current": 96, "percentile": 24, "allInYield": 3.61, "view": "估值不便宜，但质量较好" },
+    { "market": "欧洲 HY", "current": 350, "percentile": 22, "allInYield": 6.15, "view": "可选但不宜追高 beta" },
+    { "market": "GBP IG", "current": 120, "percentile": 34, "allInYield": 5.85, "view": "票息吸引，通胀风险约束" },
+    { "market": "亚洲美元债", "current": 190, "percentile": 42, "allInYield": 5.70, "view": "分化大，金融与地产需拆开" },
+    { "market": "澳洲 IG", "current": 84, "percentile": 28, "allInYield": 5.09, "view": "银行债相对稳健" }
+  ],
+  "regionalValue": [
+    { "region": "美国", "duration": 1, "curve": 0, "inflation": 0, "credit": -1, "fxHedge": 0, "liquidity": 2, "total": 2, "view": "国债优于 HY，IG 中性偏防御" },
+    { "region": "德国", "duration": 2, "curve": 1, "inflation": 1, "credit": 0, "fxHedge": 0, "liquidity": 1, "total": 5, "view": "核心欧债与欧元 IG 相对占优" },
+    { "region": "英国", "duration": 1, "curve": 1, "inflation": -1, "credit": 0, "fxHedge": -1, "liquidity": 1, "total": 1, "view": "Gilt 收益率高，但通胀粘性要求克制" },
+    { "region": "香港", "duration": 0, "curve": 0, "inflation": 0, "credit": -1, "fxHedge": 1, "liquidity": 1, "total": 1, "view": "港元债偏稳，信用需避开弱地产" },
+    { "region": "日本", "duration": -1, "curve": 2, "inflation": 0, "credit": 0, "fxHedge": -1, "liquidity": 1, "total": 1, "view": "短中端和曲线策略优于无保护长久期" },
+    { "region": "澳大利亚", "duration": 1, "curve": 1, "inflation": 0, "credit": 1, "fxHedge": 0, "liquidity": 1, "total": 5, "view": "政府债、半政府债、银行债均衡较好" }
+  ],
+  "factorSynthesis": [
+    { "factor": "久期", "score": 1, "evidence": "多数市场 10Y 收益率处高分位，但 BoJ 正常化与英国通胀限制无差别加久期。", "sourceCharts": "利率水平、实际利率、政策路径" },
+    { "factor": "曲线", "score": 1, "evidence": "曲线从倒挂走向修复，日本/英国/澳洲曲线更正常，美国曲线修复空间有限。", "sourceCharts": "2s10s、收益率曲线" },
+    { "factor": "通胀保护", "score": 0, "evidence": "通胀主线回落，但英国、澳洲与能源扰动使 inflation-linked 债券保留配置价值。", "sourceCharts": "核心通胀、实际利率" },
+    { "factor": "信用β", "score": -1, "evidence": "信用利差处低分位，总收益率高主要来自基础利率，风险补偿不足。", "sourceCharts": "信用利差、all-in yield 拆解" },
+    { "factor": "信用质量", "score": 1, "evidence": "违约率仍低，但贷款标准、私募信用与供给压力要求偏向 IG、银行债、短久期信用。", "sourceCharts": "信用周期、利差分位" },
+    { "factor": "地区相对价值", "score": 2, "evidence": "德国与澳洲综合得分靠前，美国国债可配但高 beta 信用靠后，日本需规避政策正常化尾部。", "sourceCharts": "地区热力图" }
+  ],
+  "bondMatrix": [
+    { "region": "美国", "government": "看好", "linker": "中性", "ig": "中性", "hy": "回避", "cash": "中性", "rationale": "基础利率高支持国债久期，但 IG/HY 利差偏紧，HY 风险补偿不足。" },
+    { "region": "德国", "government": "看好", "linker": "中性偏看好", "ig": "看好", "hy": "中性", "cash": "低配", "rationale": "ECB 宽松路径较清晰，核心欧债与高质量欧元信用相对占优。" },
+    { "region": "英国", "government": "中性偏看好", "linker": "中性偏看好", "ig": "中性", "hy": "回避", "cash": "中性", "rationale": "Gilt 收益率高，但通胀与期限溢价波动仍需控制仓位。" },
+    { "region": "香港", "government": "中性", "linker": "不适用", "ig": "中性偏看好", "hy": "回避", "cash": "中性", "rationale": "港元债受美元利率牵引，信用上金融优于地产，弱资质需回避。" },
+    { "region": "日本", "government": "中性偏低配", "linker": "中性", "ig": "中性", "hy": "回避", "cash": "中性", "rationale": "收益率抬升带来价值，但政策正常化使长端 JGB 风险更高。" },
+    { "region": "澳大利亚", "government": "看好", "linker": "中性", "ig": "看好", "hy": "中性偏低配", "cash": "低配", "rationale": "ACGB 与半政府债票息较好，银行债质量与收益较均衡。" }
+  ],
+  "finalViews": {
+    "overweight": ["德国 Bund / 欧元 IG", "澳洲政府债 / 半政府债 / 银行债", "美国中长久期国债"],
+    "neutral": ["英国 Gilt 与 Linkers", "香港高质量金融信用债", "日本短中端 JGB / 日元 IG"],
+    "underweight": ["美国 HY", "弱资质亚洲地产信用", "日本无保护长久期 JGB", "高 beta 欧洲 HY"]
+  },
+  "risks": [
+    { "title": "通胀再起", "body": "能源、工资或关税冲击可能推迟降息，直接打击长久期债券表现。" },
+    { "title": "信用利差重新定价", "body": "若增长快速恶化，当前偏紧利差可能无法覆盖违约与评级下调风险。" },
+    { "title": "日本政策正常化", "body": "BoJ 若更快退出宽松，全球期限溢价可能上行，并影响亚洲债券估值。" },
+    { "title": "汇率与对冲成本", "body": "跨地区债券配置需要单独核算 FX 与对冲成本，否则名义收益率比较会失真。" }
+  ]
+}
